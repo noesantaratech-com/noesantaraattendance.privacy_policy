@@ -1,0 +1,1 @@
+# noesantaraattendance.privacy_policy
